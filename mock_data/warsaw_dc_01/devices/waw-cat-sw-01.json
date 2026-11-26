@@ -1,0 +1,5 @@
+{
+  "switch_stack_status": "MEMBER_2_DOWN",
+  "poe_remaining_watts": "280W",
+  "interface_status:GigabitEthernet1/0/24": "down"
+}

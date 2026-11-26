@@ -1,0 +1,38 @@
+[
+  {
+    "hostname": "waw-csr-rt-01",
+    "issue_type": "ROUTING_ISSUE",
+    "description": "BGP neighbor 192.168.100.1 is in Idle state, indicating primary ISP gateway peering is down. Traffic has failed over to the backup link, causing a 15ms latency increase. This is tracked under active Incident INC0091823 due to an unplanned ISP fiber cut. No scheduled RITM exists to downgrade this severity, so it remains a HIGH severity issue.",
+    "severity": "HIGH"
+  },
+  {
+    "hostname": "waw-nex-leaf-01",
+    "issue_type": "PHYSICAL_ERROR",
+    "description": "Interface Ethernet1/10 is reporting 185 CRC errors and 22 input errors, indicating physical layer degradation (bad cable, dirty fiber, or faulty SFP). According to the cabling map, this port connects to Palo Alto WAN Interface (waw-pa-fw-01 port1). No active ServiceNow ticket is registered to address this issue.",
+    "severity": "MEDIUM"
+  },
+  {
+    "hostname": "waw-f5-lb-01",
+    "issue_type": "REDUNDANCY_DEGRADED",
+    "description": "Load balancer pool 'web_pool' member 10.100.4.12:80 (Secondary Standby Node) is DOWN. The primary node 10.100.4.11:80 is healthy and handling traffic, which limits the impact. This is tracked under active Incident INC0091880.",
+    "severity": "MEDIUM"
+  },
+  {
+    "hostname": "waw-pa-fw-01",
+    "issue_type": "SECURITY_VIOLATION",
+    "description": "Firewall rule 'Allow-Any-To-Internet' allows service 'any' from 'trust' to 'untrust', which violates the Corporate Firewall Security Zoning Guidelines (POL-SEC-2026). However, this is currently a compliant exception mitigated by active approved RITM0082731 for temporary wide migration testing. It must be decommissioned within 48 hours of migration completion.",
+    "severity": "LOW"
+  },
+  {
+    "hostname": "waw-cat-sw-01",
+    "issue_type": "REDUNDANCY_DEGRADED",
+    "description": "Switch stack member 2 is DOWN, degrading stack redundancy. This is mitigated and downgraded to LOW severity because it is actively scheduled for replacement under approved Change Request CHG0019901.",
+    "severity": "LOW"
+  },
+  {
+    "hostname": "waw-apic-01",
+    "issue_type": "ACI_FAULT",
+    "description": "ACI Fault F1032 is active on port eth1/10 due to administrative shutdown or cabling issue. This is mitigated and downgraded to LOW severity as it is scheduled for physical fiber replacement and transceiver upgrade (10G SFP+ to 25G SFP28) under approved Change Request CHG0019283.",
+    "severity": "LOW"
+  }
+]

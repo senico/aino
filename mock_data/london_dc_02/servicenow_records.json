@@ -1,0 +1,11 @@
+[
+  {
+    "record_type": "INC",
+    "number": "INC0092100",
+    "short_description": "Secondary APIC Controller alert - check synchronization state on lon-apic-01",
+    "status": "Resolved",
+    "device_hostname": "lon-apic-01",
+    "assigned_to": "Eve Taylor (DR Ops)",
+    "summary_notes": "Synchronization lag alert on standby APIC controller. Automated self-healing DB sync completed successfully. Issue resolved and fabric status returned to green."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "os_version": "10.1.6",
+  "security_rules": [
+    {
+      "name": "Allow-Any-To-Internet",
+      "from": "trust",
+      "to": "untrust",
+      "service": "any",
+      "action": "allow"
+    },
+    {
+      "name": "Allow-Internal-DNS",
+      "from": "trust",
+      "to": "dmz",
+      "service": "dns",
+      "action": "allow"
+    }
+  ]
+}

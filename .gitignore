@@ -1,0 +1,17 @@
+# Environments
+venv/
+myenv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+aino.db
+network_audit.db
+chroma_data/
+
+# Logs
+logs/

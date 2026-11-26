@@ -1,0 +1,17 @@
+{
+  "os_version": "15.1.5",
+  "pools": {
+    "web_pool": {
+      "status": "green",
+      "members": {
+        "10.100.4.11:80": "up",
+        "10.100.4.12:80": "down"
+      }
+    }
+  },
+  "ssl_certs": {
+    "star_corp_local": {
+      "expiry_date": "2026-07-20"
+    }
+  }
+}

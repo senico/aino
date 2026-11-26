@@ -1,0 +1,11 @@
+{
+  "os_version": "9.3(10)",
+  "vpc_status": "peer-keepalive-successful",
+  "interfaces": {
+    "Ethernet1/1": {
+      "status": "up",
+      "crc_errors": 0,
+      "input_errors": 0
+    }
+  }
+}

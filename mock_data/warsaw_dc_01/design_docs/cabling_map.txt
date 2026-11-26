@@ -1,0 +1,10 @@
+=========================================================
+Warsaw Primary DC Cabling Design Map (Low Level Design)
+=========================================================
+
+1. Nexus Switch connections:
+- waw-nex-leaf-01 interface Ethernet1/10 connects to Palo Alto WAN Interface (waw-pa-fw-01 port1). This is a critical backbone link. Any link errors on Ethernet1/10 will cause routing instability between the external firewall and the leaf fabric.
+- waw-nex-leaf-01 interface Ethernet1/1 connects to F5 Load Balancer (waw-f5-lb-01 management port).
+
+2. ACI Spine/Leaf interconnections:
+- Pod-1 Leaf switches (waw-apic-01 spine/leaf fabric) interfaces eth1/1-4 connect to Pod-1 Spines.

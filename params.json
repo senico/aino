@@ -1,0 +1,40 @@
+{
+  "project_id": "AINO_System",
+  "llm_config": {
+    "orchestrator_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.2
+    },
+    "cisco_aci_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    },
+    "cisco_nexus_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    },
+    "palo_alto_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    },
+    "f5_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    },
+    "cisco_ios_router_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    },
+    "cisco_ios_switch_agent": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.0
+    }
+  }
+}

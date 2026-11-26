@@ -1,0 +1,47 @@
+[
+  {
+    "record_type": "CHANGE",
+    "number": "CHG0019283",
+    "short_description": "Cabling replacement and port eth1/10 upgrade on waw-apic-01",
+    "status": "Approved",
+    "device_hostname": "waw-apic-01",
+    "assigned_to": "John Doe (L1 NOC)",
+    "summary_notes": "Physical fiber replacement planned for waw-apic-01 port eth1/10. Transceiver will be upgraded from 10G SFP+ to 25G SFP28 to support increased traffic load between Spine and Leaf. Downtime is estimated at 15 minutes, fully approved and scheduled."
+  },
+  {
+    "record_type": "RITM",
+    "number": "RITM0082731",
+    "short_description": "Approved temporary wide migration rule Allow-Any-To-Internet on waw-pa-fw-01",
+    "status": "Active",
+    "device_hostname": "waw-pa-fw-01",
+    "assigned_to": "Alice Smith (Security)",
+    "summary_notes": "Temporary security exception approved to allow wide-open outbound testing ('Allow-Any-To-Internet') during the legacy application migration phase. This rule must be decommissioned within 48 hours after migration completion."
+  },
+  {
+    "record_type": "CHANGE",
+    "number": "CHG0019901",
+    "short_description": "Replace failed stack member 2 on switch waw-cat-sw-01",
+    "status": "Approved",
+    "device_hostname": "waw-cat-sw-01",
+    "assigned_to": "Bob Johnson (DC Ops)",
+    "summary_notes": "DC Ops technician dispatched to Warsaw Primary DC to replace failed stack member 2 on waw-cat-sw-01 switch stack. Configuration backup verified; new hardware is staged and ready to join stack."
+  },
+  {
+    "record_type": "INC",
+    "number": "INC0091823",
+    "short_description": "ISP Link Down - BGP Session Idle to 192.168.100.1 on waw-csr-rt-01",
+    "status": "In Progress",
+    "device_hostname": "waw-csr-rt-01",
+    "assigned_to": "Charlie Brown (WAN Team)",
+    "summary_notes": "ISP reported fiber cut on primary transit route. BGP session went down (Idle state). Traffic successfully failed over to backup transit, but latency increased by 15ms. Carrier ticket opened: #ISP-981723. Estimated time to repair: 4 hours."
+  },
+  {
+    "record_type": "INC",
+    "number": "INC0091880",
+    "short_description": "Load Balancer Alert - pool member down on waw-f5-lb-01",
+    "status": "New",
+    "device_hostname": "waw-f5-lb-01",
+    "assigned_to": "David Miller (App Delivery)",
+    "summary_notes": "Application monitoring alerted that 10.100.4.12:80 is not responding to HTTP health checks. Secondary node is DOWN. Primary node waw-f5-lb-01 (10.100.4.11) is healthy and handling all production web traffic. App team notified."
+  }
+]

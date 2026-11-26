@@ -1,0 +1,91 @@
+{
+  "common_sharepoint_folders": [
+    "mock_data/common/standards"
+  ],
+  "sites": {
+    "warsaw_dc_01": {
+      "site_name": "Warsaw Primary Data Center",
+      "sharepoint_folders": [
+        "mock_data/warsaw_dc_01/design_docs"
+      ]
+    },
+    "london_dc_02": {
+      "site_name": "London Secondary Data Center",
+      "sharepoint_folders": [
+        "mock_data/london_dc_02/design_docs"
+      ]
+    }
+  },
+  "devices": [
+    {
+      "hostname": "waw-apic-01",
+      "site_id": "warsaw_dc_01",
+      "type": "cisco_aci",
+      "api_port": 443,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-nex-leaf-01",
+      "site_id": "warsaw_dc_01",
+      "type": "cisco_nexus",
+      "ssh_port": 22,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-nex-spine-01",
+      "site_id": "warsaw_dc_01",
+      "type": "cisco_nexus",
+      "ssh_port": 22,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-pa-fw-01",
+      "site_id": "warsaw_dc_01",
+      "type": "palo_alto",
+      "api_port": 443,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-f5-lb-01",
+      "site_id": "warsaw_dc_01",
+      "type": "f5_bigip",
+      "api_port": 443,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-cat-sw-01",
+      "site_id": "warsaw_dc_01",
+      "type": "cisco_ios_switch",
+      "ssh_port": 22,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "waw-csr-rt-01",
+      "site_id": "warsaw_dc_01",
+      "type": "cisco_ios_router",
+      "ssh_port": 22,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "lon-apic-01",
+      "site_id": "london_dc_02",
+      "type": "cisco_aci",
+      "api_port": 443,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "lon-nex-leaf-01",
+      "site_id": "london_dc_02",
+      "type": "cisco_nexus",
+      "ssh_port": 22,
+      "credential_profile": "tacacs"
+    },
+    {
+      "hostname": "lon-pa-fw-01",
+      "site_id": "london_dc_02",
+      "type": "palo_alto",
+      "api_port": 443,
+      "credential_profile": "tacacs"
+    }
+  ]
+}

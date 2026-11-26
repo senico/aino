@@ -1,0 +1,7 @@
+=========================================================
+Corporate Firewall Security Zoning Guidelines (POL-SEC-2026)
+=========================================================
+
+1. Security Zone Rules:
+- Direct rules allowing service "any" from the internal network zone (trust) to the public internet (untrust) are strictly forbidden unless there is a temporary migration approval note in the site's project plans. Any unauthorized rule allowing from: trust to: untrust with service: any must be reported as a HIGH severity security violation.
+- Access to public DNS services (e.g. 8.8.8.8) is allowed only from dmz or external zones.

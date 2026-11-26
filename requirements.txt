@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-ollama
+fastembed
+pydantic
+sqlalchemy
+pypdf
+pandas
+openai
+chromadb
+python-dotenv
+streamlit
+netmiko
+watchdog

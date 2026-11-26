@@ -1,0 +1,22 @@
+=========================================================
+Warsaw Primary DC HLD & LLD Network Guidelines
+=========================================================
+
+1. Cisco ACI Fault Guideline:
+- Fault F1032 indicates physical port down or SFP transceiver missing on the Leaf fabric. If a critical server is attached, this must be solved immediately.
+- Fault F1036 indicates a virtual interface mismatch or VLAN configuration mismatch on the endpoint group (EPG) mapping.
+
+2. F5 BIG-IP Load Balancer Redundancy Policy:
+- The pool "web_pool" hosts the main commercial corporate website. It has two members: 10.100.4.11:80 (Primary Node) and 10.100.4.12:80 (Secondary Standby Node).
+- Mitigating circumstance: If 10.100.4.12:80 is DOWN, it is considered a MEDIUM severity risk because the primary node is still handling the traffic. However, if the primary node 10.100.4.11:80 goes down, this is a CRITICAL finding as it causes a complete service outage.
+
+3. Catalyst Switch Stack Redundancy Policy:
+- The switch stack waw-cat-sw-01 must have exactly 3 members active. If member 2 or 3 is down, stack redundancy is degraded, which is a MEDIUM severity issue. If member 1 (stack master) goes down, it is a HIGH severity issue.
+- Mitigating circumstance: Any stack member down that is actively scheduled for replacement via an approved Change Request (e.g. CHG0019901) should be downgraded to LOW severity.
+
+4. WAN BGP Routing Policy:
+- The WAN router waw-csr-rt-01 establishes BGP peering to ISP primary gateway 192.168.100.1.
+- If the BGP session to 192.168.100.1 is down (Idle/Active), WAN traffic fails over to the backup link. This is a HIGH severity issue due to loss of main bandwidth.
+- Mitigating circumstance: If an active Request Item (RITM) is logged for scheduled ISP fiber work, downgrade the session down severity to LOW.
+
+

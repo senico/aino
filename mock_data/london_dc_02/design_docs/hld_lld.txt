@@ -1,0 +1,7 @@
+=========================================================
+London Secondary DC HLD & LLD Network Guidelines
+=========================================================
+
+1. Maintenance Window Note:
+- London Secondary DC is the disaster recovery site. Regular maintenance tasks are performed every Sunday, and physical ports might report temporary faults during switch updates.
+- If a port is down, check if it's Pod-1 Leaf.

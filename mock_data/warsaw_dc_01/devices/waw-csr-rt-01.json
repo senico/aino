@@ -1,0 +1,5 @@
+{
+  "bgp_neighbor_state:192.168.100.1": "Idle",
+  "wan_tunnel_status": "up",
+  "ospf_neighbor_state:10.10.10.1": "FULL"
+}

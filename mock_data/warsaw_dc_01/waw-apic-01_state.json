@@ -1,0 +1,11 @@
+{
+  "os_version": "5.2(7f)",
+  "faults": [
+    {
+      "code": "F1032",
+      "description": "Port eth1/10 down due to administrative shutdown or cabling issue",
+      "severity": "major",
+      "affected": "topology/pod-1/node-101/sys/phys-[eth1/10]"
+    }
+  ]
+}

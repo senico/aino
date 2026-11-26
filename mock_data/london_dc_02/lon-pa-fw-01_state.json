@@ -1,0 +1,12 @@
+{
+  "os_version": "10.1.6",
+  "security_rules": [
+    {
+      "name": "Allow-Any-To-Web-DMZ",
+      "from": "trust",
+      "to": "dmz",
+      "service": "http",
+      "action": "allow"
+    }
+  ]
+}
